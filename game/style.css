@@ -1,0 +1,28 @@
+/* Brinewake page shell — dark harbour wall around the canvas. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #071a26; }
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  color: #cfe8ee;
+}
+.wrap { max-width: 1280px; width: 100%; padding: 12px; }
+canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #0b3d5c;
+  border: 3px solid #2b1c0e;
+  border-radius: 10px;
+  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.55);
+}
+.hint {
+  text-align: center;
+  font-size: 14px;
+  letter-spacing: 0.02em;
+  opacity: 0.85;
+  margin: 10px 0 0;
+}
